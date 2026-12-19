@@ -43,16 +43,16 @@ In this project, I configured a Microsoft Azure lab environment using Windows an
 
 ## High-Level Steps
 
-- Create 2 virtual machines, one with Windows 10 and the other with Ubuntu
-- Connect to the Windows 10 VM using Remote Desktop
-- Install Wireshark within the Windows 10 VM
-- Initiate a non-stop ping to the Ubuntu VM, add an inbound rule in the Ubuntu VM’s Network Security Group to deny ICMP traffic, and observe the effect in Wireshark
-- Re-enable ICMP traffic in the Ubuntu VM’s Network Security Group, observe the effect in Wireshark, then end the ping activity
-- SSH into the Ubuntu VM and observe the effect in Wireshark, then exit SSH
-- In the Windows 10 VM, attempt to issue the VM a new IP address using ipconfig /renew and observe DHCP traffic in Wireshark
-- Use the nslookup command and observe DNS traffic in Wireshark
-- Observe ongoing RDP traffic in Wireshark
-- Delete Resource Groups in Azure
+1. Deploy Windows 10 and Ubuntu Server virtual machines in Microsoft Azure.
+2. Establish an RDP connection to the Windows VM and install Wireshark.
+3. Capture ICMP traffic and establish a baseline for network connectivity.
+4. Simulate a connectivity issue by configuring an inbound NSG rule to deny ICMP traffic.
+5. Modify the NSG rule to allow ICMP traffic and verify restored connectivity.
+6. Establish an SSH connection to the Ubuntu VM and analyze SSH traffic.
+7. Renew the Windows VM's DHCP configuration and analyze DHCP traffic.
+8. Perform a DNS lookup and analyze DNS queries and responses.
+9. Analyze ongoing RDP traffic using port-based filtering.
+10. Delete the Azure resource group and associated resources.
 
 ## What I Did
 
