@@ -7,14 +7,12 @@ In this project, I configured a Microsoft Azure lab environment using Windows an
 
 ## Skills Demonstrated
 
-- Network packet capture and protocol analysis using Wireshark
-- Network traffic filtering by protocol and TCP port
-- Network connectivity testing and troubleshooting using ICMP
-- Azure virtual machine, virtual network, and subnet configuration
-- Network traffic filtering using Azure Network Security Groups
+- Network packet capture, protocol analysis, and display filtering using Wireshark
+- ICMP connectivity testing and troubleshooting through baseline testing, configuration changes, and verification
+- Azure virtual machine deployment and virtual network and subnet configuration
+- Network traffic filtering using Azure Network Security Groups (NSGs)
 - DHCP lease renewal and DNS name resolution analysis
 - Remote system access using SSH and RDP
-- Network troubleshooting through baseline testing, configuration changes, and verification
 
 ## Lab Environment & Technologies
 
@@ -56,6 +54,7 @@ In this project, I configured a Microsoft Azure lab environment using Windows an
 
 ## What I Did
 
+### 1. Configure the Azure Lab Environment
 <p>
 <img src="https://i.imgur.com/PuaPt3D.png" height="100%" width="100%"/>
 </p>
@@ -72,6 +71,7 @@ I retrieved VM1's public IP address from the Azure portal and used Remote Deskto
 
 <br />
 
+### 2. Capture and Analyze ICMP Traffic
 <p>
 <img src="https://i.imgur.com/qZAaOKM.png" height="100%" width="100%"/>
 </p>
@@ -80,6 +80,7 @@ After connecting to VM1, I installed Wireshark and began capturing network traff
 
 <br />
 
+### 3. Simulate a Network Connectivity Issue
 <p>
 <img src="https://i.imgur.com/r2sTBjV.png" height="100%" width="100%"/>
 </p>
@@ -96,6 +97,7 @@ After applying the deny rule, I observed that the ping requests began timing out
 
 <br />
 
+### 4. Restore and Verify Network Connectivity
 <p>
 <img src="https://i.imgur.com/jDPXYbg.png" height="15%" width="15%"/>
 </p>
@@ -112,6 +114,7 @@ After modifying the security rule, I confirmed that ICMP Echo Replies resumed in
 
 <br />
 
+### 5. Capture and Analyze SSH Traffic
 <p>
 <img src="https://i.imgur.com/0gWpLSn.png" height="100%" width="100%"/>
 </p>
@@ -120,6 +123,7 @@ I applied the `ssh` display filter in Wireshark and used PowerShell to establish
 
 <br />
 
+### 6. Capture and Analyze DHCP Traffic
 <p>
 <img src="https://i.imgur.com/4jzRJ1P.png" height="100%" width="100%"/>
 </p>
@@ -128,6 +132,7 @@ I applied the `dhcp` display filter in Wireshark and executed `ipconfig /renew` 
 
 <br />
 
+### 7. Capture and Analyze DNS Traffic
 <p>
 <img src="https://i.imgur.com/wrRxGbT.png" height="100%" width="100%"/>
 </p>
@@ -136,6 +141,7 @@ I applied the `dns` display filter in Wireshark and used `nslookup www.google.co
 
 <br />
 
+### 8. Capture and Analyze RDP Traffic + Clean Up Azure Resources
 <p>
 <img src="https://i.imgur.com/mFVXr7c.png" height="100%" width="100%"/>
 </p>
